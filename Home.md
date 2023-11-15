@@ -6,6 +6,20 @@ Esto es una prueba de mi wiki
 
 ![](https://github.com/daquinga2020/Mecatronica-2023-2024/blob/main/L2/carretera-de-anochecer-nubes-y-bosque_2560x1440_xtrafondos.com.jpg)
 
+## 18 de septiembre, Robots
+En esta clase repasamos qué es un robot. Los **robots** son entidades físicas situadas en un entorno. Podemos definir el **entorno** como el lugar que rodea al robot, y es donde desarrolla sus actividades.
+El robot interactúa con el entorno de dos formas diferentes. Por un lado recibe estímulos a través de los sensores, obtiendo información del entorno a través de ellos, por otro lado, el robot emplea actuadores para actuar en el entorno.
+
+![imagen](https://github.com/daquinga2020/Mecatronica-2023-2024/assets/90764494/26e77002-5bf4-44a4-8aa2-094091454467)
+
+En el anterior esquema podemos observar cómo sería nuestro robot. El **procesador** es el que determina la relación que hay entre los estímulos de entrada y las respuestas del robot.
+
+Para la clasificación de los robots se podría separar en dos áreas:
+- Robots manipuladores
+- Robots de locomoción
+
+En cuanto a los **grados de libertad (GDL)** de un sólido rígido se podría deficinir como el número mínimo de coordenadas independientes que se necesitan para su localización en ese espacio. Sin embargo estos **GDL** se pueden reducir si se añaden **restricciones** o si se trata de un objeto con **simetría de revolución** en el eje z.
+
 ## 23 de octubre, FPGAs libres
 Hoy hemos visto el funcionamiento de las FPGAs mediante los test ya integrados en el mismo. Al conectar la FPGA se encienden todos los LEDs y pulsando el pulsador SW1 cambia el modo en el que se encienden los LEDs, y pulsando el pulsador SW2 acelera la animación.
 
