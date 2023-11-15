@@ -34,7 +34,7 @@ Para el diseño 2D utilizamos el programa de dibujo 2D **Inkscape**. Realizamos 
 
 ![mosaico](https://github.com/daquinga2020/Mecatronica-2023-2024/assets/90764494/4d45381f-10a7-4ef4-a65b-9785966a6bbe)
 
-## 4 y 9 de octubre Diseño 3D
+## 4 y 9 de octubre, Diseño 3D
 Para el diseño 3D utilizamos el programa de diseño 3D **Libre** y multiplataforma **FreeCAD**. Realizamos algunos ejemplos como los siguientes:
 - Anillo de Mickey Mouse
 ![Captura desde 2023-10-09 09-42-03](https://github.com/daquinga2020/Mecatronica-2023-2024/assets/90764494/bfe8d6d4-6de0-4628-a4f8-9712f67ad61f)
@@ -45,6 +45,8 @@ Para el diseño 3D utilizamos el programa de diseño 3D **Libre** y multiplatafo
 Además realizamos un croquis de un corazón para posteriormente realizar un extrusión del mismo.
 ![imagen](https://github.com/daquinga2020/Mecatronica-2023-2024/assets/90764494/814a4081-54c7-44fd-90e3-1435e909c6a8)
 
+## 11, 16 y 18 de octubre, Continuación de estructuras mecánicas
+En estas clases continuamos viendo más cosas acerca de las estructuras mecánicas como pinzas simples o paralelas, los tipos de ruedas como la estándar, la loca, la omnidireccional..., y cómo es la construcción de los robots diferenciales.
 
 ## 23 de octubre, FPGAs libres
 Hoy hemos visto el funcionamiento de las FPGAs mediante los test ya integrados en el mismo. Al conectar la FPGA se encienden todos los LEDs y pulsando el pulsador SW1 cambia el modo en el que se encienden los LEDs, y pulsando el pulsador SW2 acelera la animación.
