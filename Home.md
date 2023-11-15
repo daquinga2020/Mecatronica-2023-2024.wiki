@@ -20,6 +20,16 @@ Para la clasificación de los robots se podría separar en dos áreas:
 
 En cuanto a los **grados de libertad (GDL)** de un sólido rígido se podría deficinir como el número mínimo de coordenadas independientes que se necesitan para su localización en ese espacio. Sin embargo estos **GDL** se pueden reducir si se añaden **restricciones** o si se trata de un objeto con **simetría de revolución** en el eje z.
 
+## 25 de septiembre, Estructuras mecánicas
+En esta clase hablamos sobre los dos tipos de articulaciones:
+- Articulaciones de rotación. Imponen una restriccion en los eslabones, y sólo permite que exista un movimiento relativo de rotación entre ellos.
+    - Modelo alámbrico. Las articulaciones se reducen a un punto y los eslabones a rectas. En ángulo entre ellos es φ. Esta configuración sólo tiene 1 GDL
+    - Articulaciones pasivas. Se necesita un eje que atraviese los dos eslabones por sus extremos de unión. Al eje se le añaden unos topes en los extremos para que no se salga.
+- Articulaciones lineales.
+
+
+
+
 ## 23 de octubre, FPGAs libres
 Hoy hemos visto el funcionamiento de las FPGAs mediante los test ya integrados en el mismo. Al conectar la FPGA se encienden todos los LEDs y pulsando el pulsador SW1 cambia el modo en el que se encienden los LEDs, y pulsando el pulsador SW2 acelera la animación.
 
