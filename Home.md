@@ -27,6 +27,12 @@ En esta clase hablamos sobre los dos tipos de articulaciones:
     - Articulaciones pasivas. Se necesita un eje que atraviese los dos eslabones por sus extremos de unión. Al eje se le añaden unos topes en los extremos para que no se salga.
 - Articulaciones lineales.
 
+## 27 de septiembre, Diseño 2D
+Para el diseño 2D utilizamos el programa de dibujo 2D Inkscape. Realizamos algunos ejemplos como por ejemplo un corazón y un mosaico con flechas.
+
+![Captura desde 2023-11-15 08-54-40](https://github.com/daquinga2020/Mecatronica-2023-2024/assets/90764494/deeeb4ca-ba8f-403d-9d87-3419b187ff5b)
+
+![mosaico](https://github.com/daquinga2020/Mecatronica-2023-2024/assets/90764494/4d45381f-10a7-4ef4-a65b-9785966a6bbe)
 
 
 
