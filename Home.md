@@ -28,12 +28,22 @@ En esta clase hablamos sobre los dos tipos de articulaciones:
 - Articulaciones lineales.
 
 ## 27 de septiembre, Diseño 2D
-Para el diseño 2D utilizamos el programa de dibujo 2D Inkscape. Realizamos algunos ejemplos como por ejemplo un corazón y un mosaico con flechas.
+Para el diseño 2D utilizamos el programa de dibujo 2D **Inkscape**. Realizamos algunos ejemplos como por ejemplo un corazón y un mosaico con flechas.
 
 ![Captura desde 2023-11-15 08-54-40](https://github.com/daquinga2020/Mecatronica-2023-2024/assets/90764494/deeeb4ca-ba8f-403d-9d87-3419b187ff5b)
 
 ![mosaico](https://github.com/daquinga2020/Mecatronica-2023-2024/assets/90764494/4d45381f-10a7-4ef4-a65b-9785966a6bbe)
 
+## 4 y 9 de octubre Diseño 3D
+Para el diseño 3D utilizamos el programa de diseño 3D **Libre** y multiplataforma **FreeCAD**. Realizamos algunos ejemplos como los siguientes:
+- Anillo de Mickey Mouse
+![Captura desde 2023-10-09 09-42-03](https://github.com/daquinga2020/Mecatronica-2023-2024/assets/90764494/bfe8d6d4-6de0-4628-a4f8-9712f67ad61f)
+
+- Pieza plana con dos taladros
+![Captura desde 2023-10-09 09-34-57](https://github.com/daquinga2020/Mecatronica-2023-2024/assets/90764494/17353c75-c323-476c-9eab-436c5f608183)
+
+Además realizamos un croquis de un corazón para posteriormente realizar un extrusión del mismo.
+![imagen](https://github.com/daquinga2020/Mecatronica-2023-2024/assets/90764494/814a4081-54c7-44fd-90e3-1435e909c6a8)
 
 
 ## 23 de octubre, FPGAs libres
